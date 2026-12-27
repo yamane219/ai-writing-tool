@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+# 弱点が書かれているため、GitHubに上げない
+security-report-*.md

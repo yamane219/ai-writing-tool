@@ -1,0 +1,11 @@
+[server]
+# 認証がないため、このPC以外からは開けないようにする
+address = "localhost"
+# 初回起動時のメールアドレス確認を省く
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2563eb"
